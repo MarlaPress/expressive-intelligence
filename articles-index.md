@@ -13,7 +13,7 @@
 - [The Authority Leak: How Speakers Leak Their Power Without Knowing It](the-authority-leak.md)
 - [The Script Is Dead: Why Your Message Isn’t Landing](script-is-dead.md)
 - [Trust in the Age of AI](trust-in-the-age-of-ai.md)
-- [What Happens When You Speak from Gratitude?](what-happens-when-you-speak-from-gratitude?.md)
+- [What Happens When You Speak from Gratitude?](what-happens-when-you-speak-from-gratitude.md)
 - [When Your Intelligence Gets in the Way of Your Message](when-your-intelligence-gets-in-the-way-of-your-message.md)
 - [Why Speaking to be Liked Makes You Boring](why-speaking-to-be-liked-makes-you-boring.md)
 - [Why We Need Expressive Intelligence Now](why-we-need-expressive-intelligence-now.md)
